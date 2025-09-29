@@ -1,0 +1,402 @@
+customer_name,state,city
+Bharat,Gujarat,Ahmedabad
+Pearl,Maharashtra,Pune
+Jahan,Madhya Pradesh,Bhopal
+Divsha,Rajasthan,Jaipur
+Kasheen,West Bengal,Kolkata
+Hazel,Karnataka,Bangalore
+Sonakshi,Jammu and Kashmir,Kashmir
+Aarushi,Tamil Nadu,Chennai
+Jitesh,Uttar Pradesh,Lucknow
+Yogesh,Bihar,Patna
+Anita,Kerala ,Thiruvananthapuram
+Shrichand,Punjab,Chandigarh
+Mukesh,Haryana,Chandigarh
+Vandana,Himachal Pradesh,Simla
+Bhavna,Sikkim,Gangtok
+Kanak,Goa,Goa
+Sagar,Nagaland,Kohima
+Manju,Andhra Pradesh,Hyderabad
+Ramesh,Gujarat,Ahmedabad
+Sarita,Maharashtra,Pune
+Deepak,Madhya Pradesh,Bhopal
+Monisha,Rajasthan,Jaipur
+Atharv,West Bengal,Kolkata
+Vini,Karnataka,Bangalore
+Pinky,Jammu and Kashmir,Kashmir
+Bhishm,Maharashtra,Mumbai
+Hitika,Madhya Pradesh,Indore
+Pooja,Bihar,Patna
+Hemant,Kerala ,Thiruvananthapuram
+Sahil,Punjab,Chandigarh
+Ritu,Haryana,Chandigarh
+Manish,Himachal Pradesh,Simla
+Amit,Sikkim,Gangtok
+Sanjay,Goa,Goa
+Nidhi,Nagaland,Kohima
+Nishi,Maharashtra,Mumbai
+Ashmi,Madhya Pradesh,Indore
+Parth,Maharashtra,Pune
+Lisha,Madhya Pradesh,Bhopal
+Paridhi,Rajasthan,Jaipur
+Parishi,West Bengal,Kolkata
+Ajay,Karnataka,Bangalore
+Kirti,Jammu and Kashmir,Kashmir
+Mayank,Maharashtra,Mumbai
+Yaanvi,Madhya Pradesh,Indore
+Sonal,Bihar,Patna
+Sharda,Kerala ,Thiruvananthapuram
+Aditya,Punjab,Chandigarh
+Rachna,Haryana,Chandigarh
+Chirag,Maharashtra,Mumbai
+Anurag,Madhya Pradesh,Indore
+Tushina,Goa,Goa
+Farah,Nagaland,Kohima
+Sabah,Maharashtra,Mumbai
+Nida,Madhya Pradesh,Indore
+Priyanka,Maharashtra,Pune
+Tulika,Madhya Pradesh,Bhopal
+Shefali,Rajasthan,Jaipur
+Sanskriti,West Bengal,Kolkata
+Shruti,Karnataka,Bangalore
+Subhashree,Jammu and Kashmir,Kashmir
+Sweta,Maharashtra,Mumbai
+Pournamasi,Madhya Pradesh,Indore
+Pratyusmita,Bihar,Patna
+Chayanika,Kerala ,Thiruvananthapuram
+Tanvi,Punjab,Chandigarh
+Anjali,Haryana,Chandigarh
+Rhea,Himachal Pradesh,Simla
+Piyali,Sikkim,Gangtok
+Charika,Goa,Goa
+Mitali,Nagaland,Kohima
+Akanksha,Andhra Pradesh,Hyderabad
+Arsheen,Gujarat,Ahmedabad
+Mahima,Maharashtra,Pune
+Shreya,Madhya Pradesh,Bhopal
+Chandni,Rajasthan,Jaipur
+Ekta,West Bengal,Kolkata
+Bathina,Karnataka,Bangalore
+Avni,Maharashtra,Mumbai
+Aayushi,Madhya Pradesh,Indore
+Bhawna,Madhya Pradesh,Indore
+Krutika,Bihar,Patna
+Shreya,Kerala ,Thiruvananthapuram
+Samiksha,Maharashtra,Mumbai
+Sheetal,Madhya Pradesh,Indore
+Pooja,Himachal Pradesh,Simla
+Sanjna,Maharashtra,Mumbai
+Swetha,Madhya Pradesh,Indore
+Bhaggyasree,Maharashtra,Mumbai
+Gunjan,Madhya Pradesh,Indore
+Akancha,Maharashtra,Mumbai
+Rashmi,Madhya Pradesh,Indore
+Parna,Madhya Pradesh,Bhopal
+Subhasmita,Rajasthan,Jaipur
+Suhani,West Bengal,Kolkata
+Noopur,Karnataka,Bangalore
+Vijay,Jammu and Kashmir,Kashmir
+Amisha,Tamil Nadu,Chennai
+Kritika,Uttar Pradesh,Lucknow
+Shubhi,Maharashtra,Mumbai
+Maithilee,Madhya Pradesh,Indore
+Shaily,Maharashtra,Mumbai
+Ekta,Madhya Pradesh,Indore
+Riya,Maharashtra,Mumbai
+Shweta,Madhya Pradesh,Indore
+Swetlana,Goa,Goa
+Shivani,Maharashtra,Mumbai
+Kishwar,Madhya Pradesh,Indore
+Aakanksha,Madhya Pradesh,Indore
+Megha,Maharashtra,Pune
+Sakshi,Madhya Pradesh,Bhopal
+Adhvaita,Rajasthan,Jaipur
+Raksha,West Bengal,Kolkata
+Stuti,Karnataka,Bangalore
+Srishti,Jammu and Kashmir,Kashmir
+Surabhi,Tamil Nadu,Chennai
+Manshul,Uttar Pradesh,Lucknow
+Anjali,Maharashtra,Mumbai
+Namrata,Punjab,Chandigarh
+Anchal,Haryana,Chandigarh
+Inderpreet,Himachal Pradesh,Simla
+Wale,Maharashtra,Mumbai
+Anisha,Nagaland,Kohima
+Kiran,Maharashtra,Mumbai
+Turumella,Madhya Pradesh,Indore
+Ameesha,Maharashtra,Pune
+Madhulika,Madhya Pradesh,Bhopal
+Rishabh,Rajasthan,Jaipur
+Akash,West Bengal,Kolkata
+Anubhaw,Karnataka,Bangalore
+Dhirajendu,Maharashtra,Mumbai
+Pranav,Madhya Pradesh,Indore
+Arindam,Uttar Pradesh,Lucknow
+Akshat,Maharashtra,Mumbai
+Shubham,Madhya Pradesh,Indore
+Ayush,Punjab,Chandigarh
+Daksh,Haryana,Chandigarh
+Rane,Maharashtra,Mumbai
+Navdeep,Madhya Pradesh,Indore
+Ashwin,Goa,Goa
+Aman,Nagaland,Kohima
+Devendra,Andhra Pradesh,Hyderabad
+Kartik,Gujarat,Ahmedabad
+Shivam,Maharashtra,Pune
+Harsh,Madhya Pradesh,Bhopal
+Nitant,Rajasthan,Jaipur
+Ayush,Maharashtra,Mumbai
+Priyanshu,Madhya Pradesh,Indore
+Nishant,Maharashtra,Mumbai
+Vaibhav,Madhya Pradesh,Indore
+Shivam,Uttar Pradesh,Lucknow
+Akshay,Bihar,Patna
+Shourya,Kerala ,Thiruvananthapuram
+Mohan,Maharashtra,Mumbai
+Mohit,Madhya Pradesh,Indore
+Shubham,Himachal Pradesh,Simla
+Soumya,Sikkim,Gangtok
+Pooja,Goa,Goa
+Surabhi,Maharashtra,Mumbai
+Anudeep,Madhya Pradesh,Indore
+Noshiba,Gujarat,Ahmedabad
+Sanjova,Maharashtra,Pune
+Meghana,Madhya Pradesh,Bhopal
+Surabhi,Rajasthan,Jaipur
+Ashmeet,West Bengal,Kolkata
+Shreyoshe,Karnataka,Bangalore
+Surbhi,Maharashtra,Mumbai
+Sakshi,Madhya Pradesh,Indore
+Vaibhavi,Uttar Pradesh,Lucknow
+Sanjana,Bihar,Patna
+Snehal,Punjab,Chandigarh
+Duhita,Haryana,Chandigarh
+Mousam,Maharashtra,Mumbai
+Aditi,Madhya Pradesh,Indore
+Savi,Madhya Pradesh,Indore
+Teena,Andhra Pradesh,Hyderabad
+Rutuja,Gujarat,Ahmedabad
+Aayushi,Maharashtra,Mumbai
+Shivangi,Madhya Pradesh,Indore
+Rohit,Rajasthan,Jaipur
+Ayush,West Bengal,Kolkata
+Abhishek,Karnataka,Bangalore
+Asish,Jammu and Kashmir,Kashmir
+Dinesh,Tamil Nadu,Chennai
+Akshay,Uttar Pradesh,Lucknow
+Sajal,Bihar,Patna
+Avish,Kerala ,Thiruvananthapuram
+Abhishek,Maharashtra,Mumbai
+Siddharth,Madhya Pradesh,Indore
+Aditya,Himachal Pradesh,Simla
+Sukant,Sikkim,Gangtok
+Sukrith,Maharashtra,Mumbai
+Sauptik,Madhya Pradesh,Indore
+Shishu,Andhra Pradesh,Hyderabad
+Divyansh,Gujarat,Ahmedabad
+Ishit,Maharashtra,Pune
+Aryan,Madhya Pradesh,Bhopal
+Yash,Maharashtra,Mumbai
+Shivanshu,Madhya Pradesh,Indore
+Sudheer,Karnataka,Bangalore
+Ankit,Maharashtra,Mumbai
+Dhanraj,Madhya Pradesh,Indore
+Vipul,Uttar Pradesh,Lucknow
+Apsingekar,Bihar,Patna
+Suman,Kerala ,Thiruvananthapuram
+Nripraj,Punjab,Chandigarh
+Utsav,Maharashtra,Mumbai
+Kshitij,Madhya Pradesh,Indore
+Hrisheekesh,Maharashtra,Mumbai
+Swapnil,Madhya Pradesh,Indore
+Harsh,Nagaland,Kohima
+Mane,Andhra Pradesh,Hyderabad
+Praneet,Maharashtra,Mumbai
+Sandeep,Madhya Pradesh,Indore
+Ankur,Madhya Pradesh,Bhopal
+Dheeraj,Rajasthan,Jaipur
+Ajay,West Bengal,Kolkata
+Tejas,Karnataka,Bangalore
+Rohan,Maharashtra,Mumbai
+Shyam,Madhya Pradesh,Indore
+Kartik,Madhya Pradesh,Indore
+Tanushree,Maharashtra,Mumbai
+Nikita,Punjab,Chandigarh
+Apoorva,Haryana,Chandigarh
+Aastha,Himachal Pradesh,Simla
+Mahima,Sikkim,Gangtok
+Harshita,Maharashtra,Mumbai
+Krishna,Madhya Pradesh,Indore
+Ananya,Andhra Pradesh,Hyderabad
+Moumita,Gujarat,Ahmedabad
+Arti,Maharashtra,Pune
+Palak,Maharashtra,Mumbai
+Sanjana,Madhya Pradesh,Indore
+Pranjali,West Bengal,Kolkata
+Sneha,Karnataka,Bangalore
+Ashvini,Maharashtra,Mumbai
+Mrunal,Maharashtra,Mumbai
+Swati,Madhya Pradesh,Indore
+Snel,Kerala ,Thiruvananthapuram
+Soodesh,Punjab,Chandigarh
+Aniket,Haryana,Chandigarh
+Rohan,Himachal Pradesh,Simla
+K,Sikkim,Gangtok
+Abhishek,Goa,Goa
+Kushal,Nagaland,Kohima
+Soumyabrata,Andhra Pradesh,Hyderabad
+Gaurav,Gujarat,Ahmedabad
+Shubham,Maharashtra,Pune
+Abhijeet,Madhya Pradesh,Bhopal
+Abhijeet,Maharashtra,Mumbai
+Anand,Madhya Pradesh,Indore
+Swapnil,Maharashtra,Mumbai
+Chikku,Madhya Pradesh,Indore
+Akshay,Tamil Nadu,Chennai
+Aayush,Uttar Pradesh,Lucknow
+Amol,Bihar,Patna
+Manibalan,Kerala ,Thiruvananthapuram
+Aromal,Maharashtra,Mumbai
+Arun,Madhya Pradesh,Indore
+Komal,Himachal Pradesh,Simla
+Ankit,Sikkim,Gangtok
+Vikash,Goa,Goa
+Parakh,Nagaland,Kohima
+Pranav,Andhra Pradesh,Hyderabad
+Gunjal,Gujarat,Surat
+Saurabh,Maharashtra,Mumbai
+Divyeta,Madhya Pradesh,Indore
+Megha,Rajasthan,Udaipur
+Divyeshkumar,Uttar Pradesh,Allahabad
+Bhosale,Punjab,Amritsar
+Dashyam,Gujarat,Surat
+Mrinal,Maharashtra,Mumbai
+Apoorv,Rajasthan,Udaipur
+Pooja,Uttar Pradesh,Allahabad
+Masurkar,Punjab,Amritsar
+Saptadeep,Gujarat,Surat
+Sumeet,Maharashtra,Mumbai
+Shatayu,Madhya Pradesh,Indore
+Brijesh,Rajasthan,Udaipur
+Vedant,Uttar Pradesh,Allahabad
+Rohan,Punjab,Amritsar
+Abhishek,Gujarat,Surat
+Divyansha,Maharashtra,Mumbai
+Shivani,Madhya Pradesh,Indore
+Aditi,Rajasthan,Udaipur
+Aashna,Uttar Pradesh,Allahabad
+Monu,Punjab,Amritsar
+Sathya,Gujarat,Surat
+Aman,Maharashtra,Mumbai
+Rohan,Madhya Pradesh,Indore
+Abhishek,Rajasthan,Udaipur
+Aishwarya,Uttar Pradesh,Allahabad
+Anand,Punjab,Amritsar
+Suraj,Gujarat,Surat
+Ishpreet,Maharashtra,Mumbai
+Amlan,Madhya Pradesh,Indore
+Swapnil,Delhi,Delhi
+Bhargav,Madhya Pradesh,Delhi
+Abhijit,Delhi,Delhi
+Jaydeep,Madhya Pradesh,Bhopal
+Pradeep,Delhi,Delhi
+Sujay,Madhya Pradesh,Delhi
+Jay,Delhi,Delhi
+Phalguni,Madhya Pradesh,Bhopal
+Preksha,Delhi,Delhi
+Geetanjali,Madhya Pradesh,Delhi
+Kajal,Delhi,Delhi
+Sukruta,Punjab,Amritsar
+Utkarsh,Gujarat,Surat
+Sanjay,Maharashtra,Mumbai
+Karandeep,Madhya Pradesh,Indore
+Neha,Rajasthan,Udaipur
+Jayanti,Uttar Pradesh,Allahabad
+Sandra,Punjab,Amritsar
+Akshata,Gujarat,Surat
+Vishakha,Maharashtra,Mumbai
+Prajakta,Karnataka,Bangalore
+Shruti,Maharashtra,Mumbai
+Dipali,Madhya Pradesh,Indore
+Shreya,Uttar Pradesh,Lucknow
+Smriti,Bihar,Patna
+Girase,Kerala ,Thiruvananthapuram
+Monica,Punjab,Chandigarh
+Sidharth,Maharashtra,Mumbai
+Bhutekar,Madhya Pradesh,Indore
+Shikhar,Maharashtra,Mumbai
+Rahul,Madhya Pradesh,Indore
+Sudhir,Nagaland,Kohima
+Nikhil,Punjab,Chandigarh
+Ankit,Haryana,Chandigarh
+Shikhar,Himachal Pradesh,Simla
+Vineet,Sikkim,Gangtok
+Vivek,Goa,Goa
+Jaideep,Nagaland,Kohima
+Ankur,Andhra Pradesh,Hyderabad
+Shardul,Gujarat,Ahmedabad
+Syed,Maharashtra,Pune
+Mhatre,Madhya Pradesh,Indore
+Saurabh,Andhra Pradesh,Hyderabad
+Chetan,Gujarat,Ahmedabad
+Mukund,Maharashtra,Pune
+Shantanu,Maharashtra,Mumbai
+Shruti,Madhya Pradesh,Indore
+Jesal,West Bengal,Kolkata
+Priyanka,Madhya Pradesh,Indore
+Krutika,Andhra Pradesh,Hyderabad
+Trupti,Gujarat,Ahmedabad
+Soumya,Maharashtra,Pune
+Shreya,Maharashtra,Mumbai
+Mahima,Madhya Pradesh,Indore
+Aparajita,West Bengal,Kolkata
+Muskan,Madhya Pradesh,Indore
+Shreya,Andhra Pradesh,Hyderabad
+Surbhi,Gujarat,Ahmedabad
+Tejeswini,Maharashtra,Pune
+Pratiksha,Maharashtra,Mumbai
+Oshin,Madhya Pradesh,Indore
+Saloni,West Bengal,Kolkata
+Soumya,Rajasthan,Udaipur
+Komal,Uttar Pradesh,Allahabad
+Paromita,Punjab,Amritsar
+Shreyshi,Gujarat,Surat
+Rhea,Maharashtra,Mumbai
+Mitali,Madhya Pradesh,Indore
+Jesslyn,Rajasthan,Udaipur
+Seema,Uttar Pradesh,Allahabad
+Manisha,Rajasthan,Udaipur
+Priyanka,Uttar Pradesh,Allahabad
+Piyam,Punjab,Amritsar
+Aayushi,Gujarat,Surat
+Parin,Maharashtra,Mumbai
+Shweta,Rajasthan,Udaipur
+Amruta,Delhi,Delhi
+Hemangi,Delhi,Delhi
+Atul,Delhi,Delhi
+Ginny,Madhya Pradesh,Indore
+Manjiri,Delhi,Delhi
+Nirja,Delhi,Delhi
+Anjali,Delhi,Delhi
+Mugdha,Delhi,Delhi
+Mansi,Madhya Pradesh,Indore
+Gaurav,Rajasthan,Udaipur
+Harshal,Delhi,Delhi
+Omkar,Delhi,Delhi
+Yohann,Delhi,Delhi
+Prashant,Delhi,Delhi
+Yogesh,Madhya Pradesh,Indore
+Anmol,Rajasthan,Udaipur
+Diwakar,Delhi,Delhi
+Shubham,Delhi,Delhi
+Patil,Delhi,Delhi
+Harsh,Delhi,Delhi
+Hitesh,Madhya Pradesh,Bhopal
+Nandita,Rajasthan,Jaipur
+Parnavi,West Bengal,Kolkata
+Arpita,Karnataka,Bangalore
+Shubham,Jammu and Kashmir,Kashmir
+Kalyani,Tamil Nadu,Chennai
+Komal,Uttar Pradesh,Lucknow
+Kartikay,Bihar,Patna
+Ankita,Maharashtra,Mumbai
