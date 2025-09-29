@@ -1,4 +1,4 @@
-<img width="1241" height="699" alt="2025-09-29_19-49-20" src="https://github.com/user-attachments/assets/0384e9c8-760b-4cfa-a5dd-f39df8250a52" /># 🛒 E-Commerce Sales Analysis with Power BI  
+🛒 E-Commerce Sales Analysis with Power BI  
 
 This project analyzes sales performance using an Indian E-Commerce dataset.  
 It includes **data cleaning, modeling with a star schema, and an interactive Power BI dashboard** that provides insights into sales, profit, targets, customer trends, and regional distribution.  
