@@ -36,16 +36,6 @@ The project uses three datasets:
 
 ---
 
-## 📷 Dashboard Preview  
-
-👉 Add your dashboard image here once exported:  
-
-![Power BI Dashboard](powerbi-dashboard/dashboard-preview.png)  
-
-*(To add your image: export dashboard screenshot → save it inside `powerbi-dashboard/` → update the path above.)*  
-
----
-
 ## ⚡ Insights from Dashboard  
 
 - **Electronics & Clothing** drive majority of sales.  
